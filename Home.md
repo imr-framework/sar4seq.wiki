@@ -1,10 +1,5 @@
 Welcome to the sar4seq wiki!
 
----
-layout: page
-title: sar4seq
----
-
 ### Specific Absorption Rate (SAR)
 
 Check out a video on [YouTube](https://www.youtube.com/watch?v=2XroYwUxzD4) to learn more about SAR. 
